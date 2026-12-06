@@ -5,6 +5,10 @@
 
 Start only if [`01-control-plane.md`](./01-control-plane.md) is signed off.
 
+## ads-platform this phase
+
+Still **no** HTTP to running Ruab and **no** git writes. Import ads-platform `AGENTS.md` (and architecture notes) as knowledge. First CoS program is pending-ad funnel + CRM dashboard zeros — open ROADMAP items, analysed from docs only. Mapping: [ads-platform.md](../architecture/ads-platform.md).
+
 ## Prerequisites
 
 - [ ] Phase 1 sign-off

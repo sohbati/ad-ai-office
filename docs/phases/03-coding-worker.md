@@ -5,6 +5,10 @@
 
 Start only if [`02-first-working-org.md`](./02-first-working-org.md) is signed off.
 
+## ads-platform this phase
+
+First time agents **edit** [github.com/sohbati/ads-platform](https://github.com/sohbati/ads-platform): clone in Docker, follow `AGENTS.md` boundaries, PR to a **fork**. No host `:8092`, no `ads_platform` DSN, no `PANEL_API_TOKEN`. Mapping: [ads-platform.md](../architecture/ads-platform.md).
+
 ## Prerequisites
 
 - [ ] Phase 2 sign-off

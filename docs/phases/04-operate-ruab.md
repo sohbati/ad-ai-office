@@ -5,6 +5,10 @@
 
 Start only if [`03-coding-worker.md`](./03-coding-worker.md) is signed off.
 
+## ads-platform this phase
+
+First time the office **operates a running Ruab**: read panel (`:8092/api/v1/panel`), stats, catalog (`:4000`). Writes (block, review, publish) wait for your approval. Dedicated staff user, never `script_8` super-admin. Re-run the pending-ad program with **read APIs**. Mapping: [ads-platform.md](../architecture/ads-platform.md).
+
 ## Prerequisites
 
 - [ ] Phase 3 sign-off

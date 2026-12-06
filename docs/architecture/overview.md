@@ -67,6 +67,8 @@ CoS coordinates. It does not write production code or hold production credential
 
 ## Target system (Ruab)
 
+The only product this office manages is [github.com/sohbati/ads-platform](https://github.com/sohbati/ads-platform). Service ports, ROADMAP mapping, and forbidden integrations: [ads-platform.md](./ads-platform.md).
+
 ads-platform is a Persian classifieds marketplace (`ruab.ir`), not an advertiser/campaign network.
 
 - Public site: Go templates → BFF → backend → PostgreSQL `ads_platform`

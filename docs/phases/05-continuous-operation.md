@@ -5,6 +5,10 @@
 
 Start only if [`04-operate-ruab.md`](./04-operate-ruab.md) is signed off.
 
+## ads-platform this phase
+
+Still one product: ads-platform. Specialists, weekly briefs, and kill-switch wrap the same git + panel + approval gates. No auto-merge to ads-platform `main` without you. Mapping: [ads-platform.md](../architecture/ads-platform.md).
+
 ## Prerequisites
 
 - [ ] Phase 4 sign-off

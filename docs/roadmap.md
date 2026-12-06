@@ -2,6 +2,8 @@
 
 Detailed checklists live in `docs/phases/`. This page is the map.
 
+The only product under management is [ads-platform](https://github.com/sohbati/ads-platform). See [architecture/ads-platform.md](./architecture/ads-platform.md) so office phases are not confused with ads-platform ROADMAP phases.
+
 ## Phases
 
 | Phase | Outcome | Agents live | Exit test |

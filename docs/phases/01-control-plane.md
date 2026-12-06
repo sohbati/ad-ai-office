@@ -5,6 +5,10 @@
 
 Start this file only if [`00-architecture.md`](./00-architecture.md) is signed off.
 
+## ads-platform this phase
+
+**Do not change ads-platform.** This phase builds only the office (api, worker, web, schema `office`). The product remains [github.com/sohbati/ads-platform](https://github.com/sohbati/ads-platform); see [ads-platform.md](../architecture/ads-platform.md).
+
 ## Prerequisites
 
 - [ ] PostgreSQL 16 reachable locally

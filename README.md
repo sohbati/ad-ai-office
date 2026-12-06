@@ -60,6 +60,7 @@ Analyze why ads sit in pending review too long, and why CRM dashboard numbers ar
 
 | Document | Contents |
 |----------|----------|
+| [ads-platform mapping](./docs/architecture/ads-platform.md) | The only product this office manages; services, ROADMAP, tools |
 | [Architecture overview](./docs/architecture/overview.md) | System context, layers, long-term NL path |
 | [Decisions (ADRs)](./docs/architecture/decisions.md) | Approved trade-offs |
 | [Domain model](./docs/architecture/domain-model.md) | Aggregates, state machines, roles |

@@ -2,6 +2,8 @@
 
 Each file in this folder is a **management checklist** for one phase. Use them in order.
 
+These are **office** phases. They are not the Phase 1/2/3 in ads-platform `ROADMAP.md`. How each office phase may (or must not) touch that repo: [ads-platform.md](../architecture/ads-platform.md).
+
 After you finish a phase:
 
 1. Tick every box that is actually true.

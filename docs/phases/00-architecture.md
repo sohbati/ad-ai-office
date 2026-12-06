@@ -15,6 +15,10 @@
 - This documentation set in `github.com/sohbati/ad-ai-office`
 - Phase management files for 0–5
 
+## ads-platform this phase
+
+No product code. The mapping of this office onto [github.com/sohbati/ads-platform](https://github.com/sohbati/ads-platform) is [docs/architecture/ads-platform.md](../architecture/ads-platform.md).
+
 ## Out of scope
 
 - Application code (`cmd/`, `apps/web/`, migrations)
@@ -33,6 +37,7 @@
 
 ## Deliverables
 
+- [x] `docs/architecture/ads-platform.md`
 - [x] `docs/architecture/overview.md`
 - [x] `docs/architecture/decisions.md`
 - [x] `docs/architecture/domain-model.md`

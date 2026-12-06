@@ -49,6 +49,7 @@ Recorded in [docs/architecture/decisions.md](./docs/architecture/decisions.md):
 
 | Question | Document |
 |----------|----------|
+| How does this relate to ads-platform? | [docs/architecture/ads-platform.md](./docs/architecture/ads-platform.md) |
 | Why this shape? | [docs/architecture/decisions.md](./docs/architecture/decisions.md) |
 | What is a Task vs a Run? | [docs/architecture/domain-model.md](./docs/architecture/domain-model.md) |
 | Which package may call which? | [docs/architecture/service-boundaries.md](./docs/architecture/service-boundaries.md) |
