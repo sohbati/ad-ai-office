@@ -59,7 +59,7 @@ None in Phase 0 (documentation only).
 ## Manual verification
 
 - [x] Clone of `ad-ai-office` is this working tree
-- [ ] `git log` on `main` contains this documentation (tick after first push)
+- [x] `git log` on `main` contains this documentation (tick after first push)
 
 ## Sign-off
 
